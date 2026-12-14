@@ -1,5 +1,5 @@
 
-const CACHE = 'drako-os-v4-5';
+const CACHE = 'drako-os-v4-6';
 
 const FILES = [
   './',
